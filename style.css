@@ -1,0 +1,110 @@
+*, *::before, *::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-image: url('asset/bg.png');
+    background-size: cover;
+    background-attachment: fixed;
+}
+
+p {
+    font-family: 'helix', 'Arial', sans-serif;
+    overflow-wrap: break-word;
+}
+
+.center {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.panel {
+    min-height: 100vh;
+    width: 100vw;
+    backdrop-filter: blur(2.5px);
+    background-color: rgba(0,0, 0, 0.5);
+}
+
+.dialog {
+    /* min-width: 300px; */
+    max-width: 75vw;
+    border: 2.55px solid #fff;
+    border-radius: 10px;
+    background-color: rgba(0,0, 0, 0.5);
+}
+
+.dialog_title {
+    min-height: 75px;
+    min-width: 100%;
+    max-width: 100%;
+    border-bottom: 2.5px solid #fff;
+    padding: 10px;
+    text-align: center;
+    color: #fff;
+}
+
+.dialog_text {
+    min-height: 100px;
+    min-width: 100%;
+    max-width: 100%;
+    padding: 10px;
+    text-align: center;
+    color: #fff;
+}
+
+.diag_text {
+    font-size: 2.5rem;
+    max-width: 100%;
+}
+
+.spoiler {
+    color: transparent;
+    background-color: #222;
+    user-select: none;
+    cursor: pointer;
+}
+
+.spoiler:hover {
+    color: inherit;
+    background-color: transparent;
+}
+
+.selector {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    padding: 10px;
+}
+
+a.button {
+    text-decoration: none;
+    color: #fff;
+    border: 2.5px solid #fff;
+    border-radius: 10px;
+    padding: 10px;
+    text-align: center;
+    font-family: 'helix', 'Arial', sans-serif;
+    font-size: 1.75rem;
+    max-width: 80%;
+}
+
+a.no {
+    background-color: #0f0;
+    color: #000;
+}
+
+a.yes {
+    background-color: #f00;
+}
+
+@font-face {
+    font-family: 'helix';
+    src: url('asset/helixftr.ttf');
+}
