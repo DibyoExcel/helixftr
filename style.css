@@ -27,6 +27,7 @@ p {
 
 .panel {
     min-height: 100vh;
+    min-height: 100dvh;
     width: 100vw;
     backdrop-filter: blur(2.5px);
     background-color: rgba(0,0, 0, 0.5);
