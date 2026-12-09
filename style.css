@@ -4,6 +4,11 @@
     padding: 0;
 }
 
+:root {
+    --border-color : #fff;
+    --font-use: 'helix', 'Arial', sans-serif;
+}
+
 html {
     scroll-behavior: smooth;
 }
@@ -15,7 +20,7 @@ body {
 }
 
 p {
-    font-family: 'helix', 'Arial', sans-serif;
+    font-family: var(--font-use);
     overflow-wrap: break-word;
 }
 
@@ -29,6 +34,7 @@ p {
     min-height: 100vh;
     min-height: 100dvh;
     width: 100vw;
+    width: 100dvw;
     backdrop-filter: blur(2.5px);
     background-color: rgba(0,0, 0, 0.5);
 }
@@ -36,7 +42,7 @@ p {
 .dialog {
     /* min-width: 300px; */
     max-width: 75vw;
-    border: 2.55px solid #fff;
+    border: 2.55px solid var(--border-color);
     border-radius: 10px;
     background-color: rgba(0,0, 0, 0.5);
 }
@@ -45,7 +51,7 @@ p {
     min-height: 75px;
     min-width: 100%;
     max-width: 100%;
-    border-bottom: 2.5px solid #fff;
+    border-bottom: 2.5px solid var(--border-color);
     padding: 10px;
     text-align: center;
     color: #fff;
@@ -91,7 +97,7 @@ a.button {
     border-radius: 10px;
     padding: 10px;
     text-align: center;
-    font-family: 'helix', 'Arial', sans-serif;
+    font-family: var(--font-use);
     font-size: 1.75rem;
     max-width: 80%;
 }
